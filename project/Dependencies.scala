@@ -3,7 +3,7 @@ import sbt._
 object Dependencies {
   val Ver = new {
     val scala2 = "2.13.18"
-    val scala3 = "3.7.4"
+    val scala3 = "3.10.1"
 
     val msgpackJava  = "0.9.12"
     val mess         = "1.0.2"

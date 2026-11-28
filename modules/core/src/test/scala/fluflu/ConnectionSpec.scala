@@ -7,7 +7,8 @@ import java.nio.channels.SocketChannel
 import java.time.Clock
 
 import fluflu.Connection.SocketOptions
-import org.mockito.ArgumentMatchers.{eq as eq_, *}
+import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.eq as eq_
 import org.mockito.Mockito.*
 import org.mockito.invocation.InvocationOnMock
 import org.mockito.stubbing.Answer
