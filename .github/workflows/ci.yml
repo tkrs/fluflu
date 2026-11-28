@@ -26,7 +26,7 @@ jobs:
           echo "value=${scala_version}" >> $GITHUB_OUTPUT
       - uses: actions/setup-java@v4
         with:
-          java-version: "11"
+          java-version: "21"
           distribution: "temurin"
           cache: "sbt"
       - uses: sbt/setup-sbt@v1
@@ -48,7 +48,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
-          java-version: "11"
+          java-version: "21"
           distribution: "temurin"
           cache: "sbt"
       - uses: sbt/setup-sbt@v1
@@ -59,7 +59,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
-          java-version: "11"
+          java-version: "21"
           distribution: "temurin"
           cache: "sbt"
       - uses: sbt/setup-sbt@v1
