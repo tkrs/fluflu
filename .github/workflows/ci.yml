@@ -34,7 +34,7 @@ jobs:
       - run: sbt ++${{ steps.scala-version.outputs.value }} examples/run
       - run: sbt ++${{ steps.scala-version.outputs.value }} coverageReport
         if: ${{ !startsWith(steps.scala-version.outputs.value, '3') }}
-      - uses: codecov/codecov-action@v5
+      - uses: codecov/codecov-action@v7
         if: ${{ !startsWith(steps.scala-version.outputs.value, '3') }}
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
