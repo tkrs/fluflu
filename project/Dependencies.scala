@@ -7,7 +7,7 @@ object Dependencies {
 
     val msgpackJava  = "0.9.12"
     val mess         = "1.0.2"
-    val scalaLogging = "3.9.6"
+    val scalaLogging = "4.0.0"
     val logback      = "1.2.3"
 
     val scalatest     = "3.2.20"
